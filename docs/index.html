@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Game Development 2026 - ผลงาน</title>
+<style>
+  :root {
+    --bg: #12181f;
+    --card: #1b232c;
+    --accent: #4caf7d;
+    --accent-2: #ffcf6b;
+    --text: #eef1f4;
+    --muted: #9aa5b1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", "Noto Sans Thai", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    padding: 48px 20px 32px;
+    text-align: center;
+    background: linear-gradient(180deg, #1a2530, var(--bg));
+    border-bottom: 3px solid var(--accent);
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 2rem;
+  }
+  header p {
+    margin: 4px 0;
+    color: var(--muted);
+  }
+  .student-badge {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 20px;
+    background: var(--card);
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    font-size: 0.95rem;
+  }
+  main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+  }
+  .lab-card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 22px 26px;
+    margin-bottom: 20px;
+    border: 1px solid #263140;
+    transition: border-color 0.2s;
+  }
+  .lab-card:hover {
+    border-color: var(--accent);
+  }
+  .lab-card h2 {
+    margin: 0 0 6px;
+    font-size: 1.25rem;
+    color: var(--accent-2);
+  }
+  .lab-card .desc {
+    color: var(--muted);
+    margin: 0 0 12px;
+    font-size: 0.95rem;
+  }
+  .lab-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .lab-links a {
+    display: inline-block;
+    padding: 8px 16px;
+    background: var(--accent);
+    color: #0c1712;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: opacity 0.2s;
+  }
+  .lab-links a:hover {
+    opacity: 0.85;
+  }
+  .lab-links a.pending {
+    background: transparent;
+    border: 1px dashed #445162;
+    color: var(--muted);
+    font-weight: 400;
+    cursor: default;
+    pointer-events: none;
+  }
+  .sub-tasks {
+    margin-top: 8px;
+    padding-left: 4px;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    border-top: 1px solid #263140;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Computer Game Development</h1>
+  <p>ปีการศึกษา 2026 — ผลงาน Lab 1–6</p>
+  <div class="student-badge">
+    673380637-7 &nbsp;|&nbsp; มนัสนันท์ จันดาเวียง &nbsp;|&nbsp; Section 3
+  </div>
+</header>
+
+<main>
+
+  <div class="lab-card">
+    <h2>Lab 1: แนะนำตัวเอง</h2>
+    <p class="desc">หน้าเว็บแนะนำตัวเอง</p>
+    <div class="lab-links">
+      <a href="lab1.html">เปิด lab1.html</a>
+    </div>
+  </div>
+
+  <div class="lab-card">
+    <h2>Lab 2: My First 2D Game</h2>
+    <p class="desc">แบบฝึกหัดที่ 2 — สร้างเกม 2D แรกด้วย Godot Engine</p>
+    <div class="lab-links">
+      <a href="game21.html">ภารกิจ 1: game21.html</a>
+      <a href="game22.html">ภารกิจ 2: game22.html</a>
+    </div>
+  </div>
+
+
+</main>
+
+<footer>
+  Computer Game Development 2026 &middot; 673380637-7 มนัสนันท์ จันดาเวียง Sec.3
+</footer>
+
+</body>
+</html>
